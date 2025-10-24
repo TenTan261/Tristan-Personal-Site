@@ -1,0 +1,512 @@
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Playfair Display", serif;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* === Section General Styles === */
+section {
+  width: 100%;
+  min-height: 100vh; /* Fit full screen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* === Background Section === */
+.background {
+  background: linear-gradient(135deg, #1a1a1a, #333);
+  position: relative;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.side-img {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+}
+
+.text-content {
+  flex: 1;
+  text-align: center;
+}
+
+.text-content h1 {
+  font-size: 4rem;
+  margin-bottom: 0.5rem;
+  color: #f4b400;
+}
+
+.text-content h2 {
+  font-size: 2rem;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+/* === Personal Info Section === */
+.personal-info {
+  background: linear-gradient(135deg, #444, #222);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.personal-content {
+  max-width: 600px;
+  color: #fff;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+  border: 3px solid #f4b400;
+}
+
+.personal-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #f4b400;
+}
+
+.personal-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #ddd;
+}
+
+/* === Responsive Design === */
+@media (max-width: 900px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .side-img {
+    width: 120px;
+    margin: 1rem 0;
+  }
+
+  .text-content h1 {
+    font-size: 2.8rem;
+  }
+
+  .text-content h2 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .text-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .text-content h2 {
+    font-size: 1.2rem;
+  }
+
+  .profile-pic {
+    width: 120px;
+    height: 120px;
+  }
+
+  .personal-content h2 {
+    font-size: 2rem;
+  }
+}
+/* === My Skills Section === */
+.my-skills {
+  background: linear-gradient(135deg, #1e1e1e, #292929);
+  min-height: 100vh; /* match other sections */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 1rem;
+  color: #fff;
+}
+
+/* === Skills Wrapper === */
+.skills-content {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap; /* wrap if small */
+  gap: 2.5rem;
+  width: 90%;
+  max-width: 1100px;
+}
+
+/* === Skill Cards === */
+.des-dev,
+.hatdog {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  padding: 2rem 1.5rem;
+  flex: 1 1 400px;
+  min-width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.des-dev:hover,
+.hatdog:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* === Images === */
+.my-skills img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 1.5rem;
+  border: 3px solid #f4b400;
+}
+
+/* === Text Styling === */
+.my-skills h3 {
+  font-size: 1.8rem;
+  color: #f4b400;
+  margin-bottom: 0.8rem;
+}
+
+.my-skills p {
+  font-size: 1.1rem;
+  color: #ddd;
+  max-width: 350px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* === Responsive Design === */
+@media (max-width: 1024px) {
+  .skills-content {
+    gap: 2rem;
+  }
+
+  .my-skills img {
+    width: 130px;
+    height: 130px;
+  }
+}
+
+@media (max-width: 768px) {
+  .skills-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .des-dev,
+  .hatdog {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .my-skills h3 {
+    font-size: 1.6rem;
+  }
+
+  .my-skills p {
+    font-size: 1rem;
+  }
+}
+
+/* === Extra Small Screens (phones under 480px) === */
+@media (max-width: 480px) {
+  .my-skills {
+    padding: 0; /* remove all padding */
+  }
+
+  .skills-content {
+    width: 100%;
+    gap: 1.5rem;
+    margin: 0;
+  }
+
+  .des-dev,
+  .hatdog {
+    border-radius: 0; /* edge-to-edge cards */
+    padding: 1.5rem 1rem;
+    width: 100%;
+    max-width: none;
+  }
+
+  .my-skills img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .my-skills h3 {
+    font-size: 1.4rem;
+  }
+
+  .my-skills p {
+    font-size: 0.95rem;
+    padding: 0 0.5rem;
+  }
+}
+
+
+/* === Contact Me Section === */
+.contact-me {
+  background: linear-gradient(135deg, #222222, #151515);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 1rem;
+  color: #fff;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Centered Card */
+.contact {
+  width: 90%;
+  max-width: 760px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 1.5rem;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Text */
+.contact h2 {
+  font-size: 2.4rem;
+  margin-bottom: 0.25rem;
+  color: #f4b400;
+}
+
+.contact h3 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  color: #ffffff;
+  opacity: 0.95;
+}
+
+.contact p {
+  font-size: 1rem;
+  color: #ddd;
+  line-height: 1.6;
+  max-width: 680px;
+}
+
+/* === Contact Button === */
+.contact-btn {
+  margin-top: 1.5rem;
+  display: inline-block;
+  padding: 0.9rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #111;
+  background: linear-gradient(90deg, #f4b400, #ffcc33);
+  border: none;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(244, 180, 0, 0.25);
+}
+
+.contact-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(244, 180, 0, 0.35);
+}
+
+/* === Responsive Design === */
+
+/* Medium screens */
+@media (max-width: 1024px) {
+  .contact-me {
+    padding: 3rem 1rem;
+  }
+  .contact {
+    padding: 2rem 1.5rem;
+  }
+  .contact h2 {
+    font-size: 2.1rem;
+  }
+}
+
+/* Small screens */
+@media (max-width: 768px) {
+  .contact-me {
+    padding: 2rem 1rem;
+  }
+  .contact {
+    padding: 1.5rem 1rem;
+  }
+ .contact h2 {
+    font-size: 1.5rem;
+  }
+
+  .contact h3 {
+    font-size: 0.9rem;
+  }
+
+  .contact p {
+    font-size: 0.9rem;
+  }
+
+  .contact-btn {
+    width: 100%;
+    border-radius: 30;
+    padding: 1rem;
+    margin-top: 0.5rem;
+  }
+}
+ /* === Footer Section === */
+.footer {
+  background: linear-gradient(135deg, #151515, #111);
+  color: #fff;
+  text-align: center;
+  padding: 2rem 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* === Footer Container === */
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* === Social Links === */
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* === Each Social Icon + Label === */
+.social-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #f4b400;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.social-icon img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-top: 0.4rem;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+/* === Hover Effects === */
+.social-icon:hover {
+  color: #ffcc33;
+}
+
+.social-icon:hover img {
+  transform: scale(1.1);
+  box-shadow: 0 6px 18px rgba(255, 204, 51, 0.4);
+}
+
+/* === Credits Text === */
+.credit {
+  font-size: 0.95rem;
+  color: #bbb;
+  letter-spacing: 0.3px;
+  margin-top: 1rem;
+}
+
+/* === Responsive Design === */
+
+/* Tablet (medium screens) */
+@media (max-width: 768px) {
+  .footer {
+    padding: 1.8rem 1rem;
+  }
+
+  .social-links {
+    gap: 1.2rem;
+  }
+
+  .social-icon {
+    font-size: 0.95rem;
+  }
+
+  .social-icon img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .credit {
+    font-size: 0.9rem;
+  }
+}
+
+/* Mobile (small screens) */
+@media (max-width: 480px) {
+  .footer {
+    padding: 1.2rem 0.5rem;
+  }
+
+  .footer-container {
+    gap: 0.8rem;
+  }
+
+  .social-links {
+    gap: 1rem;
+  }
+
+  .social-icon {
+    font-size: 0.85rem;
+  }
+
+  .social-icon img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .credit {
+    font-size: 0.8rem;
+  }
+}
